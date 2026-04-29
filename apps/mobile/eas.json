@@ -1,0 +1,14 @@
+{
+  "cli": {
+    "version": ">= 18.0.0"
+  },
+  "build": {
+    "production": {
+      "distribution": "store",
+      "ios": {
+        "image": "macos-sequoia-15.6-xcode-16.4"
+      }
+    }
+  }
+}
+
