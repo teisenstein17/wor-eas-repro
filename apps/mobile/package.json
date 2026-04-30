@@ -4,12 +4,16 @@
   "version": "0.0.0",
   "main": "index.js",
   "scripts": {
+    "eas": "eas",
     "start": "expo start"
   },
   "dependencies": {
     "expo": "~54.0.0",
     "react": "19.1.0",
     "react-native": "0.81.5"
+  },
+  "devDependencies": {
+    "eas-cli": "^18.8.1"
   }
 }
 
